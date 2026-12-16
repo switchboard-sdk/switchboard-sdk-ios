@@ -34,94 +34,94 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "SwitchboardSDK",
-            url: "https://switchboard-sdk-public.s3.amazonaws.com/builds/release/3.3.0/spm/ios/SwitchboardSDK.xcframework.zip",
-            checksum: "b86e180da1f3eb3435e83c559e71948cf8d33f997efe7bd26f0e81f86bca2d19"
+            url: "https://switchboard-sdk-public.s3.amazonaws.com/builds/release/3.4.0/spm/ios/SwitchboardSDK.xcframework.zip",
+            checksum: "a8b8e8bb132a2e05b45d456aa849282d7e4d5e3b74fd407eae6b19d85fdae935"
         ),
         .binaryTarget(
             name: "SwitchboardUI",
-            url: "https://switchboard-sdk-public.s3.amazonaws.com/builds/release/3.3.0/spm/ios/SwitchboardUI.xcframework.zip",
-            checksum: "f3ae5081a10c35f654a9c946416a03f1e20f1021cc936642da723da4a057bd2a"
+            url: "https://switchboard-sdk-public.s3.amazonaws.com/builds/release/3.4.0/spm/ios/SwitchboardUI.xcframework.zip",
+            checksum: "05d32f3b33af29d41314192f99a8ffc88c36b9d76e7c5715e8e05574403732d4"
         ),
         .binaryTarget(
             name: "SwitchboardAudioEffects",
-            url: "https://switchboard-sdk-public.s3.amazonaws.com/builds/release/3.3.0/spm/ios/SwitchboardAudioEffects.xcframework.zip",
-            checksum: "729264219941eae4539d109122c22901644c31fb3f3cf3a616ef355d58c48187"
+            url: "https://switchboard-sdk-public.s3.amazonaws.com/builds/release/3.4.0/spm/ios/SwitchboardAudioEffects.xcframework.zip",
+            checksum: "df5f04b145362bdc29811e95aa1a115b634d5873871407e177141a5e6d56e5ed"
         ),
         .binaryTarget(
             name: "SwitchboardAgora",
-            url: "https://switchboard-sdk-public.s3.amazonaws.com/builds/release/3.3.0/spm/ios/SwitchboardAgora.xcframework.zip",
-            checksum: "08aeb4d6465fe645b016e3169e7f74dc3c0be78ec4d89e331b36fd1af0f5eb12"
+            url: "https://switchboard-sdk-public.s3.amazonaws.com/builds/release/3.4.0/spm/ios/SwitchboardAgora.xcframework.zip",
+            checksum: "c555755ed90a1923cb039fecdac904a113d5f046f1c04813cef1090027379440"
         ),
         .binaryTarget(
             name: "SwitchboardRNNoise",
-            url: "https://switchboard-sdk-public.s3.amazonaws.com/builds/release/3.3.0/spm/ios/SwitchboardRNNoise.xcframework.zip",
-            checksum: "31617d2821cbe981db752a7cc16ccc06dd73102fa9aa5367a473f13bdc2ee895"
+            url: "https://switchboard-sdk-public.s3.amazonaws.com/builds/release/3.4.0/spm/ios/SwitchboardRNNoise.xcframework.zip",
+            checksum: "9fabffd88edb233be5a99df2ccc8369eef5e9c686404b2e3d5c0be70c5fab1b4"
         ),
         .binaryTarget(
             name: "SwitchboardSuperpowered",
-            url: "https://switchboard-sdk-public.s3.amazonaws.com/builds/release/3.3.0/spm/ios/SwitchboardSuperpowered.xcframework.zip",
-            checksum: "33750b8a0e6c8e8c398aa7e8835c1321ee4c2dca498264bcf2551e4dd2606393"
+            url: "https://switchboard-sdk-public.s3.amazonaws.com/builds/release/3.4.0/spm/ios/SwitchboardSuperpowered.xcframework.zip",
+            checksum: "6b87602e307fe50e5ab033f9a238ff0274939d14d0e30dd052a00893b65ec446"
         ),
         .binaryTarget(
             name: "SwitchboardAmazonIVSLowLatency",
-            url: "https://switchboard-sdk-public.s3.amazonaws.com/builds/release/3.3.0/spm/ios/SwitchboardAmazonIVSLowLatency.xcframework.zip",
-            checksum: "b033ba5392c2c7747e5ee4ad8d375811f2757570963aa214b84650dcd762ba25"
+            url: "https://switchboard-sdk-public.s3.amazonaws.com/builds/release/3.4.0/spm/ios/SwitchboardAmazonIVSLowLatency.xcframework.zip",
+            checksum: "f5e222e51e4f8bcb170e1ae95bd4bacdb3f17eefff75c97edf782efcadbc9da3"
         ),
         .binaryTarget(
             name: "SwitchboardAmazonIVSRealTime",
-            url: "https://switchboard-sdk-public.s3.amazonaws.com/builds/release/3.3.0/spm/ios/SwitchboardAmazonIVSRealTime.xcframework.zip",
-            checksum: "1742321bad6e3bee01fbf5c875a2c53b38f8f3b4efe9f54ab377c212b1635652"
+            url: "https://switchboard-sdk-public.s3.amazonaws.com/builds/release/3.4.0/spm/ios/SwitchboardAmazonIVSRealTime.xcframework.zip",
+            checksum: "75ccd94718fc53a0e64c31d58a1eb62783e8afbf9b42097f60b018e678dbb94b"
         ),
         .binaryTarget(
             name: "SwitchboardLLM",
-            url: "https://switchboard-sdk-public.s3.amazonaws.com/builds/release/3.3.0/spm/ios/SwitchboardLLM.xcframework.zip",
-            checksum: "375cc026e7120c7ffd59823f2d87983cc4f7914711bf911d3f86c5ed1a4f8080"
+            url: "https://switchboard-sdk-public.s3.amazonaws.com/builds/release/3.4.0/spm/ios/SwitchboardLLM.xcframework.zip",
+            checksum: "9685dcd10b10a4edd0d3a43bc18db84992d468dcbe08935de6522ebcb511b675"
         ),
         // llama.cpp ships as a separate dynamic framework that SwitchboardLLM.framework
         // loads at runtime (@rpath/llama.framework/llama), so it needs its own binary
         // target for SPM to embed it. ggml is bundled inside llama.framework.
         .binaryTarget(
             name: "llama",
-            url: "https://switchboard-sdk-public.s3.amazonaws.com/builds/release/3.3.0/spm/ios/llama.xcframework.zip",
-            checksum: "864c20c688aeb5bd825443910c6657968373c8a6a9260d29197c88aa868c9c6a"
+            url: "https://switchboard-sdk-public.s3.amazonaws.com/builds/release/3.4.0/spm/ios/llama.xcframework.zip",
+            checksum: "77954f996f72c4b36f78e87d3acf68235e57ca846c1fa02887f8b3a4e4725613"
         ),
         .binaryTarget(
             name: "SwitchboardOnnx",
-            url: "https://switchboard-sdk-public.s3.amazonaws.com/builds/release/3.3.0/spm/ios/SwitchboardOnnx.xcframework.zip",
-            checksum: "2ac86419c939e7d7bcec16c2bb07d6634468c1c7958a0c467c9b7c20e68190fb"
+            url: "https://switchboard-sdk-public.s3.amazonaws.com/builds/release/3.4.0/spm/ios/SwitchboardOnnx.xcframework.zip",
+            checksum: "559eb6631312bb3fabf5a86e95f6eaa8d0598cc8b3bdcbe789e6d5c154b023a4"
         ),
         .binaryTarget(
             name: "SwitchboardOpenAI",
-            url: "https://switchboard-sdk-public.s3.amazonaws.com/builds/release/3.3.0/spm/ios/SwitchboardOpenAI.xcframework.zip",
-            checksum: "0b25723ca0228e371f7e551f0f89bb7ba7594a79611f033bd1a780ce95c5c976"
+            url: "https://switchboard-sdk-public.s3.amazonaws.com/builds/release/3.4.0/spm/ios/SwitchboardOpenAI.xcframework.zip",
+            checksum: "7349dc49d25a1ea25698ac96c44654b75c17a0f9a82556f9ba71a0543c7e221f"
         ),
         .binaryTarget(
             name: "SwitchboardSherpa",
-            url: "https://switchboard-sdk-public.s3.amazonaws.com/builds/release/3.3.0/spm/ios/SwitchboardSherpa.xcframework.zip",
-            checksum: "8b4c28b01d2b5788ceb6300e07f0689717391cdc49cbe00cca9e14d30cf77f57"
+            url: "https://switchboard-sdk-public.s3.amazonaws.com/builds/release/3.4.0/spm/ios/SwitchboardSherpa.xcframework.zip",
+            checksum: "deee0737974a6aeb112a71bc7402dcb3e4645c00ac8545d19bfade0d39ac9f7a"
         ),
         .binaryTarget(
             name: "SwitchboardSileroVAD",
-            url: "https://switchboard-sdk-public.s3.amazonaws.com/builds/release/3.3.0/spm/ios/SwitchboardSileroVAD.xcframework.zip",
-            checksum: "8cb5a482c339a9927c0c23d92a135b1ebbd05c353b4788ab7b501e8dde46d27f"
+            url: "https://switchboard-sdk-public.s3.amazonaws.com/builds/release/3.4.0/spm/ios/SwitchboardSileroVAD.xcframework.zip",
+            checksum: "2f72c93f76b34c0fc60308e757699c723e4d5fb24e251379b3589786c6bb98c6"
         ),
         .binaryTarget(
             name: "SwitchboardWhisper",
-            url: "https://switchboard-sdk-public.s3.amazonaws.com/builds/release/3.3.0/spm/ios/SwitchboardWhisper.xcframework.zip",
-            checksum: "ef5f5f1db2101db2aa6bff28aecddad5a07b55e74e3f8115d874b3e9cda1eb3a"
+            url: "https://switchboard-sdk-public.s3.amazonaws.com/builds/release/3.4.0/spm/ios/SwitchboardWhisper.xcframework.zip",
+            checksum: "1ea64ac6f4dc120dc763e85ee23c1db70cedd80186aa43f08da96940b2ad3d9f"
         ),
         // whisper.cpp ships as a separate dynamic framework that
         // SwitchboardWhisper.framework loads at runtime (@rpath/whisper.framework/whisper),
         // so it needs its own binary target for SPM to embed it.
         .binaryTarget(
             name: "whisper",
-            url: "https://switchboard-sdk-public.s3.amazonaws.com/builds/release/3.3.0/spm/ios/whisper.xcframework.zip",
-            checksum: "7d007351d49cb932ffe79b882fffa045a649a4bc6f25835e0f5796d5ab9ec4f7"
+            url: "https://switchboard-sdk-public.s3.amazonaws.com/builds/release/3.4.0/spm/ios/whisper.xcframework.zip",
+            checksum: "49ad1ac4f2af8d3f1a3331842bf3648c63eea273f97701f381d8d9d16842ab77"
         ),
         .binaryTarget(
             name: "SwitchboardSmartTurn",
-            url: "https://switchboard-sdk-public.s3.amazonaws.com/builds/release/3.3.0/spm/ios/SwitchboardSmartTurn.xcframework.zip",
-            checksum: "b79925949446a6cddc5d474c6828235500f53f833729ddd99c87200c572dc851"
+            url: "https://switchboard-sdk-public.s3.amazonaws.com/builds/release/3.4.0/spm/ios/SwitchboardSmartTurn.xcframework.zip",
+            checksum: "f53b1db87aaa1289794250606d30083fab1231fb2691b8298d889b38b901f4de"
         ),
     ]
 )
